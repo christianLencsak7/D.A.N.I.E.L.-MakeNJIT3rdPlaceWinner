@@ -1,5 +1,6 @@
 # D.A.N.I.E.L.
-
+**Demo Video:** https://youtu.be/eaUMDYOciiI
+**Devpost:** https://devpost.com/software/d-a-n-i-e-l
 ## Inspiration
 The main source of inspiration for this project is that most if not all of the members of the group have a problem with getting up in the morning. Also inspired by the thought of robotics and expressing a silly yet effective solution to such a problem, we created DANIEL. Not only is this solution hectic and chaotic, it is fun and an entertaining way to start the morning while making sure you wake up.
 
